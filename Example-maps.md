@@ -4,5 +4,6 @@
 * TheDailyAutist [[http://thedailyautist.com/map/]]
 * TowerCraft [[http://server.towercraft.org/map/]]
 * MineNation.de [[http://map.minenation.de/]] (60MB map, takes about 3 or 4 minutes to render on a Athlon II X4 (4x2,3GHz), 12GB Ram and Debian Squeeze - using MISAs texture pack)
+* TNIWWT Minecraft Server: [[http://minecraft.tniwwt.net/map/]]
 
 Please feel free to add your own map!
