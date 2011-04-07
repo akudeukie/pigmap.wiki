@@ -1,3 +1,4 @@
+* zServer: [[http://zmanww.com:8080/mc/map.html]]
 * Aporkalypse Now: [[http://mc1.dtmfa.org/map/]]
 * SomethingElse: [[http://178.32.50.66/map.html]]
 * RedStrype Server: [[http://redstrype.com/cart/]]
