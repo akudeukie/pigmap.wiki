@@ -5,5 +5,6 @@
 * MineNation.de [[http://map.minenation.de/]] (60MB map, takes about 3 or 4 minutes to render on a Athlon II X4 (4x2,3GHz), 12GB Ram and Debian Squeeze - using MISAs texture pack)
 * TNIWWT Minecraft Server: [[http://minecraft.tniwwt.net/map/]]
 * zServer: [[http://zmanww.com:8080/mc/map.html]]
+* Craft - VonGrippen: [[http://craftmap.vongrippen.com/]] (Small server)
 
 Please feel free to add your own map!
