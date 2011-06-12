@@ -6,5 +6,6 @@
 * TNIWWT Minecraft Server: [[http://minecraft.tniwwt.net/map/]]
 * zServer: [[http://zmanww.com:8080/mc/map.html]]
 * Craft - VonGrippen: [[http://craftmap.vongrippen.com/]] (Small server)
+* "Awesome": [[http://minemap.ceriselight.de/]] (90MB Map, runs very well on slow vServer)
 
 Please feel free to add your own map!
