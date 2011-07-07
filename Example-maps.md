@@ -1,4 +1,4 @@
-* Aporkalypse Now: [[http://mc1.dtmfa.org/map/]]
+* Aporkalypse Now: [[http://visit.aporkalypse.net/map/]]
 * SomethingElse: [[http://178.32.50.66/map.html]]
 * RedStrype Server: [[http://redstrype.com/cart/]]
 * TowerCraft [[http://server.towercraft.org/map/]] ( 1GB Map, takes about 45 minutes to render on an Intel Xeon L5520 VPS with 1GB of ram, running 5 threads )
