@@ -1,3 +1,4 @@
+* WorldofMinecraft.eu: [[http://www.worldofminecraft.eu/mapoverview/]]
 * Aporkalypse Now: [[http://visit.aporkalypse.net/map/]]
 * RedStrype Server: [[http://redstrype.com/cart/]]
 * ceriselight.de: [[http://minemap.ceriselight.de/]]
