@@ -1,5 +1,5 @@
+* Aporkalypse Now: [[http://maps.minetato.com/pork]]
 * WorldofMinecraft.eu: [[http://www.worldofminecraft.eu/mapoverview/]]
-* Aporkalypse Now: [[http://visit.aporkalypse.net/map/]]
 * RedStrype Server: [[http://redstrype.com/cart/]]
 * 9x60.com: [[http://map.9x60.com]] 
 * Private MC Server (PMCS) [[http://kingbeetle66host.servepics.com/PMCS/pigmap-default.html]]
