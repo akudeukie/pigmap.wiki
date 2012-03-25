@@ -1,3 +1,5 @@
+_Note: This page was provided by a user.  These are not official instructions; I haven't tried this myself.  -equalpants_
+
 1. Download .zip file
 2. Unzip
 3. Modify Makefile
