@@ -1,4 +1,6 @@
-This is a crude attempt to add some form of progress information to pigmap. The changes are small enough to be displayed here.
+This is a crude attempt to add some form of progress information to pigmap. The granularity of this display is so coarse, you won't be able to deduce much as the program runs. However, once in a while, you will see a line printed.
+
+The changes are small enough to be displayed here.
 
 {{{
 +diff --git a/pigmap.cpp b/pigmap.cpp
