@@ -1,4 +1,4 @@
-_Note: This page was provided by a user.  These are not official instructions; I haven't tried this myself.  -equalpants_
+_**Note: This page was provided by the user "balthamos".  These are not official instructions; I haven't tried this myself.  -equalpants**_
 
 1. Download .zip file
 2. Unzip
