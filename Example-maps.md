@@ -5,4 +5,4 @@
 * MuttsWorld: [[http://muttsworldmine.com/map/final/]] 10k x 10k map
 * Brauhaus der Hoffnung: [[http://server.minecraft.name/map/]] PigMap with special Skins
 
-Please feel free to add your own map! :D
+Please feel free to add your own map!
