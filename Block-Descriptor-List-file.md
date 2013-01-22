@@ -23,6 +23,13 @@
 ### TRAPDOOR
 > `blockId TRAPDOOR baseTexture`
 
+### TORCH
+> `blockId TORCH torchTexture`
+
+### WIRE
+> `blockId WIRE wireTexture`
+> `blockId WIRE wireTexture wireCrossingTexture`
+
 ## Special cases
 #### SPECIAL
 > Beacon:
