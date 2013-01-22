@@ -3,6 +3,7 @@
 ## Descriptor types
 ### SOLID
 > `blockId SOLID faceTexture`
+
 > `blockId SOLID WTexture STexture UTexture`
 
 ### SOLIDORIENTED
