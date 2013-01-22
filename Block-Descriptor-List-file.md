@@ -16,9 +16,17 @@
 ### SOLIDDATA
 > `blockId SOLIDDATA faceTexture1 faceTexture2 ... faceTexture16`
 
-## Special cases
+## Specific
 ### FENCEGATE
 > `blockId FENCEGATE baseTexture`
 
 ### TRAPDOOR
 > `blockId TRAPDOOR baseTexture`
+
+## Special cases
+#### SPECIAL
+> Beacon:
+> `138 SPECIAL heartTexture standTexture casingBlockId`
+
+> Anvil:
+> `145 SPECIAL baseTexture topTexture topSlightlyDamagedTexture topVeryDamagedTexture`
