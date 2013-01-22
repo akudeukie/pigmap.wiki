@@ -1,4 +1,4 @@
-File _blocktextures.list_ is used to list textures, that are required for pigmap to build block tiles. It also complements Block Descriptor List file.
+File _blocktextures.list_ is used to list textures, that are required for pigmap to build block tiles. It also complements [Block Descriptor List file](https://github.com/akudeukie/pigmap/wiki/Block-Descriptor-List-file).
 
 File is processed sequentially, line by line. Where each line is either a _comment_ ( `#` ), a _directory directive_, _texture_ or _directive_.
 
