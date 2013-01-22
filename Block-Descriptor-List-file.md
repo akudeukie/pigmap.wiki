@@ -28,6 +28,7 @@
 
 ### WIRE
 > `blockId WIRE wireTexture`
+
 > `blockId WIRE wireTexture wireCrossingTexture`
 
 ## Special cases
