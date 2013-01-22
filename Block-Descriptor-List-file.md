@@ -1,6 +1,7 @@
 =TBD=
 
-## Descriptor types
+# Descriptor types
+## General
 ### SOLID
 > `blockId SOLID faceTexture`
 
@@ -14,3 +15,10 @@
 
 ### SOLIDDATA
 > `blockId SOLIDDATA faceTexture1 faceTexture2 ... faceTexture16`
+
+## Special cases
+### FENCEGATE
+> `blockId FENCEGATE baseTexture`
+
+### TRAPDOOR
+> `blockId TRAPDOOR baseTexture`
