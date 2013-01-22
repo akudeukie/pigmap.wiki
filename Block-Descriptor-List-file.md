@@ -71,7 +71,7 @@ Below is description of these types in detail.
 > `blockId WIRE wireTexture wireCrossingTexture`
 
 ## Special cases
-#### SPECIAL
+### SPECIAL
 > Water:
 > `8 SPECIAL water`
 
