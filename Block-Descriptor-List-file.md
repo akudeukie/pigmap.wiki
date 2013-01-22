@@ -11,3 +11,6 @@
 
 ### SOLIDROTATED
 > `blockId SOLIDROTATED topTexture sideTexture bottomTexture`
+
+### SOLIDDATA
+> `blockId SOLIDDATA faceTexture1 faceTexture2 ... faceTexture16`
