@@ -59,6 +59,11 @@ Directive does not have parameters.
 
 > `EXPAND xExpand yExpand`
 
+### OVERLAY
+`OVERLAY` directive overlays texture with another. Especially useful for combining textures with alpha channel. Overlaying texture does not have to be listed in texture list, but must be present in the same directory as original texture, that is being overlaid.
+
+> `OVERLAY textureToOverlayWith.png`
+
 ### CHEST, LCHEST
 `CHEST` and `LCHEST` are special directives, used to generated chest block tiles from chest model textures. These directives generate a couple of new textures prefixed by `/`, and suffixed by `_0` through `_2` for `CHEST` and `_0` through `_6` for `LCHEST`. So any required filters should be listed before these directives.
 
