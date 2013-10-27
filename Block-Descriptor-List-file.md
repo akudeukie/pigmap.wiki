@@ -10,6 +10,7 @@
 * SOLIDDATATRUNKROTATED
 * SOLIDOBSTRUCTED
 * SOLIDPARTIAL
+* SOLIDDATAPARTIAL
 * SOLIDDATAPARTIALFILL
 * SOLIDTRANSPARENT
 * SLABDATA
@@ -17,6 +18,7 @@
 * ITEMDATA
 * ITEMDATAORIENTED
 * ITEMDATAFILL
+* ITEMDATATALLORIENTED
 * MULTIITEMDATA
 * STAIR
 * FENCE
@@ -73,10 +75,10 @@ Below is description of these types in detail.
 ## Special cases
 ### SPECIAL
 > Water:
-> `8 SPECIAL water`
+> `8 SPECIAL waterTexture`
 
 > Lava:
-> `10 SPECIAL lava`
+> `10 SPECIAL lavaTexture`
 
 > Bed:
 > `26 SPECIAL feetEndTexture feetSideTexture feetTopTexture headEndTexture headSideTexture headTopTexture`
