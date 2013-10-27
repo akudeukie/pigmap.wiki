@@ -1,7 +1,7 @@
 =TBD=
 
 # Descriptor types
-* SOLID
+* [SOLID](#solid)
 * SOLIDORIENTED
 * SOLIDROTATED
 * SOLIDDATA
