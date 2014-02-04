@@ -4,6 +4,8 @@ _**Note: This page was provided by the user "blha303".  These are not official i
 
 2. Use `git clone https://github.com/akudeukie/pigmap.git`
 
-3. cd into pigmap/
+3. Download the latest default textures and unrar into pigmap/
 
-4. run `make`
+4. cd into pigmap/
+
+5. run `make`
