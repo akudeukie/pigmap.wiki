@@ -84,10 +84,10 @@ Currently used for iron bars, glass panes of differing colors. Also generates al
 
 ## Specific
 ### CHEST
-Simple chest:
+For single chests only (like ender chest):
 > `blockId CHEST /singleTexture` 
 
-Double chest:
+For chests, that can connect and form double chest:
 > `blockId CHEST /singleTexture /doubleTexture`
 
 ### DOOR
