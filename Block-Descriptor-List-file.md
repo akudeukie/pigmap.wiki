@@ -3,8 +3,8 @@
 # Descriptor types
 * [SOLID](#solid)
 * [SOLIDORIENTED](#solidoriented)
-* SOLIDROTATED
-* SOLIDDATA
+* [SOLIDROTATED](#solidrotated)
+* [SOLIDDATA](#soliddata)
 * SOLIDDATAFILL
 * SOLIDDATATRUNK
 * SOLIDDATATRUNKROTATED
@@ -15,26 +15,26 @@
 * SOLIDTRANSPARENT
 * SLABDATA
 * SLABDATATRUNK
-* ITEMDATA
-* ITEMDATAORIENTED
-* ITEMDATAFILL
+* [ITEMDATA](#itemdata)
+* [ITEMDATAORIENTED](#itemdataoriented)
+* [ITEMDATAFILL](#itemdatafill)
 * ITEMDATATALLORIENTED
 * MULTIITEMDATA
 * [STAIR](#stair)
-* FENCE
-* WALLDATA
-* FENCEGATE
+* [FENCE](#fence)
+* [WALLDATA](#walldata)
+* [FENCEGATE](#fencegate)
 * MUSHROOM
-* CHEST
+* [CHEST](#chest)
 * RAIL
 * RAILPOWERED
-* PANEDATA
-* DOOR
-* TRAPDOOR
-* TORCH
-* ONWALLPARTIAL
-* ONWALLPARTIALFILL
-* WIRE
+* [PANEDATA](#panedata)
+* [DOOR](#door)
+* [TRAPDOOR](#trapdoor)
+* [TORCH](#torch)
+* [ONWALLPARTIAL](#onwallpartialfill)
+* [ONWALLPARTIALFILL](#onwallpartialfill)
+* [WIRE](#wire)
 * BITANCHOR
 * STEM
 * LEVER
@@ -49,7 +49,7 @@ Below is description of these types in detail.
 > `blockId SOLID WTexture STexture UTexture`
 
 ### SOLIDORIENTED
-> `blockId SOLIDORIENTED Nbit Sbit Wbit Ebit frontTexture sideTexture topTexture`
+> `blockId SOLIDORIENTED Nindex Sindex Windex Eindex frontTexture sideTexture topTexture`
 
 ### SOLIDROTATED
 > `blockId SOLIDROTATED topTexture sideTexture bottomTexture`
@@ -57,22 +57,58 @@ Below is description of these types in detail.
 ### SOLIDDATA
 > `blockId SOLIDDATA faceTexture1 faceTexture2 ... faceTextureN`
 
+### ITEMDATA
+Creates two polygon crossed together with specified face texture. Used for grass, wheat, small mushroom, cobweb.
+> `blockId ITEMDATA faceTexture1 faceTexture2 ... faceTextureN`
+
+### ITEMDATAORIENTED
+> `blockId ITEMDATA Nindex Sindex Windex Eindex faceTexture1 faceTexture2 ... faceTextureN`
+
+### ITEMDATAFILL
+> `blockId ITEMDATAFILL fillSize faceTexture1 faceTexture2 ... faceTextureFillSize`
+
 ### STAIR
-> `blockId faceTexture`
+> `blockId STAIR faceTexture`
 
-> `blockId sideTexture topTexture`
+> `blockId STAIR sideTexture topTexture`
 
-> `blockId sideTexture topTexture bottomTexture`
+> `blockId STAIR sideTexture topTexture bottomTexture`
+
+### ONWALLPARTIALFILL
+Currently used for ladders, buttons, wall signs, tripwire hooks.
+> `blockId ONWALLPARTIALFILL Nindex Sindex Windex Eindex baseTexture topCutoff bottomCutoff leftCutoff rightCutoff`
+
+### PANEDATA
+Currently used for iron bars, glass panes of differing colors. Also generates all possible connections.
+> `blockId PANEDATA baseTexture1 baseTexture2 ... baseTextureN`
 
 ## Specific
+### CHEST
+Simple chest:
+> `blockId CHEST /singleTexture` 
+
+Double chest:
+> `blockId CHEST /singleTexture /doubleTexture`
+
+### DOOR
+> `blockId DOOR lowerTexture upperTexture`
+
+### FENCE
+Case for fences.
+> `blockId FENCE baseTexture`
+
 ### FENCEGATE
 > `blockId FENCEGATE baseTexture`
+
+### TORCH
+> `blockId TORCH torchTexture`
 
 ### TRAPDOOR
 > `blockId TRAPDOOR baseTexture`
 
-### TORCH
-> `blockId TORCH torchTexture`
+### WALLDATA
+Case for cobblestone/mossy walls.
+> `blockId WALLDATA baseTexture1 baseTexture2 ... baseTextureN`
 
 ### WIRE
 > `blockId WIRE wireTexture`
