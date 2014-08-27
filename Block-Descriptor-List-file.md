@@ -24,7 +24,7 @@
 * [FENCE](#fence)
 * [WALLDATA](#walldata)
 * [FENCEGATE](#fencegate)
-* MUSHROOM
+* [MUSHROOM](#mushroom)
 * [CHEST](#chest)
 * [RAIL](#rail)
 * [RAILPOWERED](#railpowered)
@@ -35,11 +35,11 @@
 * [ONWALLPARTIAL](#onwallpartialfill)
 * [ONWALLPARTIALFILL](#onwallpartialfill)
 * [WIRE](#wire)
-* BITANCHOR
-* STEM
+* [BITANCHOR](#bitanchor)
+* [STEM](#stem)
 * LEVER
 * SIGNPOST
-* SPECIAL
+* [SPECIAL](#special)
 
 Below is description of these types in detail.
 ## General
@@ -83,6 +83,10 @@ Currently used for iron bars, glass panes of differing colors. Also generates al
 > `blockId PANEDATA baseTexture1 baseTexture2 ... baseTextureN`
 
 ## Specific
+### BITANCHOR
+Draws combination of faces anchored on different sides of the block for each data bit. Used for vines.
+> `blockId BITANCHOR faceTexture`
+
 ### CHEST
 For single chests only (like ender chest):
 > `blockId CHEST /singleTexture` 
@@ -100,11 +104,18 @@ Case for fences.
 ### FENCEGATE
 > `blockId FENCEGATE baseTexture`
 
+### MUSHROOM
+Like... giant mushroom.
+> `blockId MUSHROOM undercapTexture stemTexture capTexture`
+
 ### RAIL
 > `blockId railTexture`
 
 ### RAILPOWERED
 > 'blockId railTexture poweredTexture`
+
+### STEM
+> `blockId disconnectedTextureSeriesName connectedTextureSeriesName`
 
 ### TORCH
 > `blockId TORCH torchTexture`
