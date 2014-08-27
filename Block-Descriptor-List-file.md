@@ -2,7 +2,7 @@
 
 # Descriptor types
 * [SOLID](#solid)
-* SOLIDORIENTED
+* [SOLIDORIENTED](#solidoriented)
 * SOLIDROTATED
 * SOLIDDATA
 * SOLIDDATAFILL
