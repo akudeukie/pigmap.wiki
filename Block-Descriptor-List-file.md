@@ -116,7 +116,7 @@ Like... giant mushroom.
 > `blockId railTexture`
 
 ### RAILPOWERED
-> 'blockId railTexture poweredTexture`
+> `blockId railTexture poweredTexture`
 
 ### STEM
 > `blockId disconnectedTextureSeriesName connectedTextureSeriesName`
