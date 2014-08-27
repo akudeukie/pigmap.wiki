@@ -19,7 +19,7 @@
 * [ITEMDATAORIENTED](#itemdataoriented)
 * [ITEMDATAFILL](#itemdatafill)
 * ITEMDATATALLORIENTED
-* MULTIITEMDATA
+* [MULTIITEMDATA](#multiitemdata)
 * [STAIR](#stair)
 * [FENCE](#fence)
 * [WALLDATA](#walldata)
@@ -66,6 +66,10 @@ Creates two polygon crossed together with specified face texture. Used for grass
 
 ### ITEMDATAFILL
 > `blockId ITEMDATAFILL fillSize faceTexture1 faceTexture2 ... faceTextureFillSize`
+
+### MULTIITEMDATA
+Creates multiple polygons crossed together with specified face texture. Used for carrots, potatoes, nether wart.
+> `blockId MULTIITEMDATA faceTexture1 faceTexture2 ... faceTextureN`
 
 ### STAIR
 > `blockId STAIR faceTexture`
