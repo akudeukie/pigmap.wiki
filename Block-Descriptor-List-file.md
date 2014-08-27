@@ -26,8 +26,8 @@
 * [FENCEGATE](#fencegate)
 * MUSHROOM
 * [CHEST](#chest)
-* RAIL
-* RAILPOWERED
+* [RAIL](#rail)
+* [RAILPOWERED](#railpowered)
 * [PANEDATA](#panedata)
 * [DOOR](#door)
 * [TRAPDOOR](#trapdoor)
@@ -99,6 +99,12 @@ Case for fences.
 
 ### FENCEGATE
 > `blockId FENCEGATE baseTexture`
+
+### RAIL
+> `blockId railTexture`
+
+### RAILPOWERED
+> 'blockId railTexture poweredTexture`
 
 ### TORCH
 > `blockId TORCH torchTexture`
