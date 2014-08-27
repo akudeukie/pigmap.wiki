@@ -20,7 +20,7 @@
 * ITEMDATAFILL
 * ITEMDATATALLORIENTED
 * MULTIITEMDATA
-* STAIR
+* [STAIR](#stair)
 * FENCE
 * WALLDATA
 * FENCEGATE
@@ -56,6 +56,13 @@ Below is description of these types in detail.
 
 ### SOLIDDATA
 > `blockId SOLIDDATA faceTexture1 faceTexture2 ... faceTextureN`
+
+### STAIR
+> `blockId faceTexture`
+
+> `blockId sideTexture topTexture`
+
+> `blockId sideTexture topTexture bottomTexture`
 
 ## Specific
 ### FENCEGATE
